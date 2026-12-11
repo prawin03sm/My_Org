@@ -1,4 +1,4 @@
-# Maison Mira boutique portfolio
+# Pravya Boutique portfolio
 
 A three-tier boutique portfolio and inquiry application.
 

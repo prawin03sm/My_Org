@@ -39,7 +39,7 @@ app.get('/api/health', (_req, res) => res.json({ status: 'ok' }));
 app.get('/api/portfolio', async (_req, res, next) => {
   try {
     const [items] = await pool.execute('SELECT id, title, category, image_url AS image, created_at AS createdAt FROM portfolio_items ORDER BY created_at DESC');
-    res.json({ studioName: 'Maison Mira', tagline: 'Made for the moments that matter.', intro: 'Thoughtful tailoring, considered details, and clothes that feel like you.', items });
+    res.json({ studioName: 'Pravya Boutique', tagline: 'Made for the moments that matter.', intro: 'Thoughtful tailoring, considered details, and clothes that feel like you.', items });
   } catch (error) { next(error); }
 });
 
