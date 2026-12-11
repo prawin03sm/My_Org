@@ -1,0 +1,11 @@
+{
+  "name": "maison-mira-boutique-app",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix client\" \"npm run dev --prefix backend\"",
+    "start": "npm run start --prefix backend",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": { "concurrently": "^9.1.0" }
+}
